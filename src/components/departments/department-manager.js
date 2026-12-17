@@ -223,7 +223,7 @@ export default function DepartmentManager() {
                             placeholder="Search departments..."
                             value={search}
                             onChange={(event) => setSearch(event.target.value)}
-                            className="w-full rounded-xl border border-slate-200 py-2.5 pl-10 pr-4 text-sm outline-none transition focus:border-violet-500 focus:ring-2 focus:ring-violet-100"
+                            className="w-full rounded-xl border border-slate-200 py-2.5 pl-10 pr-4 text-sm outline-none transition focus:border-violet-500 focus:ring-2 focus:ring-violet-100 text-black"
                         />
                     </div>
                 </div>
@@ -374,7 +374,7 @@ export default function DepartmentManager() {
                                         setForm({ ...form, name: event.target.value })
                                     }
                                     placeholder="e.g. Human Resources"
-                                    className="w-full rounded-xl border border-slate-200 px-4 py-3 text-sm outline-none transition focus:border-violet-500 focus:ring-2 focus:ring-violet-100"
+                                    className="w-full rounded-xl border border-slate-200 px-4 py-3 text-sm outline-none transition focus:border-violet-500 focus:ring-2 focus:ring-violet-100 text-black"
                                 />
                             </div>
 
@@ -394,7 +394,7 @@ export default function DepartmentManager() {
                                         })
                                     }
                                     placeholder="Briefly describe this department..."
-                                    className="w-full resize-none rounded-xl border border-slate-200 px-4 py-3 text-sm outline-none transition focus:border-violet-500 focus:ring-2 focus:ring-violet-100"
+                                    className="w-full resize-none rounded-xl border border-slate-200 px-4 py-3 text-sm outline-none transition focus:border-violet-500 focus:ring-2 focus:ring-violet-100 text-black"
                                 />
 
                                 <p className="mt-1 text-right text-xs text-slate-400">
